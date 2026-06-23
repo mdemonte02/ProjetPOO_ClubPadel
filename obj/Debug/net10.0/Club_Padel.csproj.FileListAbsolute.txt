@@ -1,0 +1,15 @@
+C:\Users\mateo\OneDrive\Bureau\Club_Padel\bin\Debug\net10.0\Club_Padel.exe
+C:\Users\mateo\OneDrive\Bureau\Club_Padel\bin\Debug\net10.0\Club_Padel.deps.json
+C:\Users\mateo\OneDrive\Bureau\Club_Padel\bin\Debug\net10.0\Club_Padel.runtimeconfig.json
+C:\Users\mateo\OneDrive\Bureau\Club_Padel\bin\Debug\net10.0\Club_Padel.dll
+C:\Users\mateo\OneDrive\Bureau\Club_Padel\bin\Debug\net10.0\Club_Padel.pdb
+C:\Users\mateo\OneDrive\Bureau\Club_Padel\obj\Debug\net10.0\Club_Padel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mateo\OneDrive\Bureau\Club_Padel\obj\Debug\net10.0\Club_Padel.AssemblyInfoInputs.cache
+C:\Users\mateo\OneDrive\Bureau\Club_Padel\obj\Debug\net10.0\Club_Padel.AssemblyInfo.cs
+C:\Users\mateo\OneDrive\Bureau\Club_Padel\obj\Debug\net10.0\Club_Padel.csproj.CoreCompileInputs.cache
+C:\Users\mateo\OneDrive\Bureau\Club_Padel\obj\Debug\net10.0\Club_Padel.sourcelink.json
+C:\Users\mateo\OneDrive\Bureau\Club_Padel\obj\Debug\net10.0\Club_Padel.dll
+C:\Users\mateo\OneDrive\Bureau\Club_Padel\obj\Debug\net10.0\refint\Club_Padel.dll
+C:\Users\mateo\OneDrive\Bureau\Club_Padel\obj\Debug\net10.0\Club_Padel.pdb
+C:\Users\mateo\OneDrive\Bureau\Club_Padel\obj\Debug\net10.0\Club_Padel.genruntimeconfig.cache
+C:\Users\mateo\OneDrive\Bureau\Club_Padel\obj\Debug\net10.0\ref\Club_Padel.dll
